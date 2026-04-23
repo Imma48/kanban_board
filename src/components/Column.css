@@ -1,0 +1,112 @@
+.column {
+  background: #f5f5f5;
+  border-radius: 8px;
+  padding: 12px;
+  min-width: 300px;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+}
+
+.column h2 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.cards-container {
+  flex: 1;
+  min-height: 200px;
+  background: transparent;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.cards-container.drag-over {
+  background: rgba(76, 175, 80, 0.1);
+}
+
+.empty-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  color: #999;
+  font-size: 14px;
+  text-align: center;
+}
+
+.add-card-btn {
+  margin-top: 12px;
+  padding: 10px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.add-card-btn:hover {
+  background: #45a049;
+}
+
+.add-card-form {
+  margin-top: 12px;
+  padding: 12px;
+  background: white;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.add-card-form input,
+.add-card-form textarea,
+.add-card-form select {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.add-card-form textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.form-actions button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.form-actions button:first-child {
+  background: #4caf50;
+  color: white;
+}
+
+.form-actions button:first-child:hover {
+  background: #45a049;
+}
+
+.form-actions button:last-child {
+  background: #f44336;
+  color: white;
+}
+
+.form-actions button:last-child:hover {
+  background: #da190b;
+}
