@@ -60,7 +60,7 @@ export const Column: React.FC<ColumnProps> = ({ column }) => {
           >
             {filteredCards.length === 0 ? (
               <div className="empty-state">
-                <p>No tasks yet. Add your first card.</p>
+                <p></p>
               </div>
             ) : (
               filteredCards.map((card, index) => (
@@ -104,13 +104,13 @@ export const Column: React.FC<ColumnProps> = ({ column }) => {
             onChange={(e) => setDueDate(e.target.value)}
           />
           <div className="form-actions">
-            <button onClick={handleAddCard}>Add Card</button>
+            <button onClick={handleAddCard}>Add Task</button>
             <button onClick={() => setIsAdding(false)}>Cancel</button>
           </div>
         </div>
       ) : (
         <button className="add-card-btn" onClick={() => setIsAdding(true)}>
-          + Add Card
+          Add Task
         </button>
       )}
     </div>

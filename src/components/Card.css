@@ -125,3 +125,60 @@
 .card-edit-actions button:last-child:hover {
   background: #da190b;
 }
+
+/*Responsiveness*/
+@media (max-width: 768px) {
+  .card {
+    padding: 10px;
+  }
+
+  .card-header h4 {
+    font-size: 13px;
+  }
+
+  .priority-badge {
+    font-size: 10px;
+    padding: 2px 6px;
+  }
+
+  .card-description {
+    font-size: 12px;
+  }
+
+  .card-due-date {
+    font-size: 11px;
+  }
+
+  .card-actions button {
+    font-size: 11px;
+    padding: 3px 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 8px;
+  }
+
+  .card-header h4 {
+    font-size: 12px;
+  }
+
+  .priority-badge {
+    font-size: 9px;
+    padding: 2px 5px;
+  }
+
+  .card-description {
+    font-size: 11px;
+  }
+
+  .card-due-date {
+    font-size: 10px;
+  }
+
+  .card-actions button {
+    font-size: 10px;
+    padding: 2px 5px;
+  }
+}

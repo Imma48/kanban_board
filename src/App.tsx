@@ -1,4 +1,3 @@
-import React from "react";
 import "./App.css";
 import { BoardProvider } from "./context/BoardProvider";
 import { Board } from "./components/Board";

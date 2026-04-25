@@ -110,3 +110,37 @@
 .form-actions button:last-child:hover {
   background: #da190b;
 }
+
+/*Responsiveness*/
+@media (max-width: 768px) {
+  .column {
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  .column h2 {
+    margin-bottom: 4px;
+    font-size: 14px;
+  }
+
+  .empty-state {
+    font-size: 12px;
+    height: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .column {
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  .column h2 {
+    font-size: 13px;
+  }
+
+  .empty-state {
+    font-size: 11px;
+    height: 300px;
+  }
+}
